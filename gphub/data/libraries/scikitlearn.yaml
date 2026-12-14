@@ -14,8 +14,8 @@ Repository:
   - Name: scikit-learn/scikit-learn
     URL: https://github.com/scikit-learn/scikit-learn
 Version:
-  - Name: 1.9.1
-    URL: https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1
+  - Name: 1.10.0
+    URL: https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0
 Installation:
   - PyPI
   - conda
