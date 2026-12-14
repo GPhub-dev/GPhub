@@ -14,7 +14,7 @@ Repository:
   - Name: andrewzm/FRK
     URL: https://github.com/andrewzm/FRK
 Version:
-  - Name: 2.3.2
+  - Name: 2.3.3
     URL: https://cran.r-project.org/package=FRK
 Installation:
   - CRAN

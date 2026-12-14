@@ -14,8 +14,8 @@ Repository:
   - Name: pymc-devs/pymc
     URL: https://github.com/pymc-devs/pymc
 Version:
-  - Name: v6.4.0
-    URL: https://github.com/pymc-devs/pymc/releases/tag/v6.4.0
+  - Name: v6.5.0
+    URL: https://github.com/pymc-devs/pymc/releases/tag/v6.5.0
 Installation:
   - PyPI
   - conda
